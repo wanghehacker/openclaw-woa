@@ -1,1 +1,1 @@
-init
+init openclaw woa
